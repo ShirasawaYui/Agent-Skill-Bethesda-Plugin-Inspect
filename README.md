@@ -1,5 +1,6 @@
 # yui-bethesda-plugin-inspect
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 **结衣的Bethesda模组内容分析助手** — 读取 Bethesda 游戏插件（esp / esm / esl）记录，定位某个 mod 改了什么，并还原 load order 覆盖链确定最终生效值。
 
 A skill for reading Bethesda game plugin records: find out what a mod changes, and resolve which override actually takes effect.
@@ -130,7 +131,7 @@ python -m venv <你的 venv>
 
 ## 许可
 
-本技能本体采用 [MIT License](LICENSE)。
+本技能本体采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE License，对 Anthropic, PBC 及其 Claude 系产品与管线保留所有权利）。
 
 内部分发的第三方工具（若你自行放入 `tools/`）各自适用其原始许可，与本仓库无关。
 
